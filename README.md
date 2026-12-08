@@ -16,18 +16,23 @@ To create and draft the given 2D engineering sketch using Autodesk Fusion by app
 2. Select the required plane for sketching. The selected plane is used as the surface for drawing the required shape.
 
 3. Use the sketching tools such as Line, Circle, Arc, Rectangle and Polygon to draw the given sketch. Draw the shape carefully using the available tools.
+
 <img width="376" height="537" alt="image" src="https://github.com/user-attachments/assets/a461b71e-e23b-4982-aeb4-925c92b1c6fa" />
 
 4. After drawing the sketch, use the sketch modifying tools such as Cut, Trim, Mirror and Move to make the necessary changes. These tools are used to remove unwanted parts and adjust the sketch.
+
 <img width="267" height="337" alt="image" src="https://github.com/user-attachments/assets/c00b02f0-7201-4cad-a3b8-483018555d96" />
 
 5. Use the Inspect tool to measure and check the dimensions of the sketch. Make sure the sketch is drawn with the required measurements.
+
 <img width="737" height="572" alt="image" src="https://github.com/user-attachments/assets/e7f588dd-4055-47ab-b39e-20b8fc9f7c8d" />
 
 6. After completing the sketch and checking the dimensions, click the Finish Sketch option to complete the 2D drawing.
+
 <img width="712" height="241" alt="image" src="https://github.com/user-attachments/assets/9b8e37e0-0e9a-4685-84d0-a268aa188784" />
 
 7. Select the completed sketch and use the Extrude option to give thickness or depth to the sketch. This helps to convert the 2D drawing into a 3D model.
+
 <img width="507" height="636" alt="image" src="https://github.com/user-attachments/assets/313fd979-218b-4587-b46f-3e3a15c17861" />
 
 8. Finally, use the Revolve option to create a 3D model by rotating the sketch around a selected axis. This is used to create the required solid shape.
@@ -37,8 +42,6 @@ To create and draft the given 2D engineering sketch using Autodesk Fusion by app
 
 ## OUTPUT:
 <img width="877" height="563" alt="2D glass" src="https://github.com/user-attachments/assets/e4039620-c0ee-442b-a578-70b3233e7218" />
-<img width="727" height="512" alt="image" src="https://github.com/user-attachments/assets/6aaf22b8-c0db-4bf6-b850-0bba7eb8d67a" />
-
 
 ## RESULT:
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
