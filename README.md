@@ -42,6 +42,8 @@ To create and draft the given 2D engineering sketch using Autodesk Fusion by app
 
 ## OUTPUT:
 <img width="877" height="563" alt="2D glass" src="https://github.com/user-attachments/assets/e4039620-c0ee-442b-a578-70b3233e7218" />
+<img width="573" height="412" alt="image" src="https://github.com/user-attachments/assets/0e8a240a-28a2-4b0b-9c68-0ccb67c02e1e" />
+
 
 ## RESULT:
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
